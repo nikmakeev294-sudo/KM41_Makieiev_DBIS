@@ -1,0 +1,19 @@
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: counter_lab
+      POSTGRES_USER: counter
+      POSTGRES_PASSWORD: counter
+    ports:
+      - "127.0.0.1:5435:5432"
+    volumes:
+      - counter_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "counter", "-d", "counter_lab"]
+      interval: 3s
+      timeout: 3s
+      retries: 30
+
+volumes:
+  counter_data:

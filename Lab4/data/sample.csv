@@ -1,0 +1,7 @@
+country,location_name,last_updated,wind_degree,wind_kph,wind_direction,sunrise,precip_mm,precip_in
+Ukraine,Kyiv,2024-05-16 08:00,180,13.2,S,05:10 AM,0.00,0.00
+Ukraine,Kyiv,2024-05-16 12:00,225,16.4,SW,05:10 AM,0.50,0.02
+Ukraine,Kyiv,2024-05-16 16:00,225,18.1,SW,05:10 AM,1.25,0.05
+Ukraine,Lviv,2024-05-16 12:00,270,17.6,W,05:41 AM,0.74,0.03
+Ukraine,Kyiv,2024-05-17 09:00,180,11.9,S,05:09 AM,0.10,0.00
+Poland,Warsaw,2024-05-16 12:00,315,9.7,NW,04:41 AM,0.22,0.01
